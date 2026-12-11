@@ -1,6 +1,7 @@
 # cargo-about configuration, used by `castor licenses`
 accepted = [
     "Apache-2.0",
+    "BSD-2-Clause",
     "BSD-3-Clause",
     "EUPL-1.2",
     "MIT",
